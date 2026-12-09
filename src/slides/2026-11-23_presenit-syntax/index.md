@@ -63,15 +63,15 @@ hue: 281.44
 完全なリストはREADME見てほしいんですが、使い所多そうなやつだけピックアップしておきます
 
 - 色を変えたい
-  - `theme`: `light`か`dark`の2択です。このスライドは`dark`
-  - `hue`: 色使いの色相だけ指定できます。oklch色空間の`h`です。このスライドは`281.44`
+    - `theme`: `light`か`dark`の2択です。このスライドは`dark`
+    - `hue`: 色使いの色相だけ指定できます。oklch色空間の`h`です。このスライドは`281.44`
 - アニメーションを切りたい
-  - `pageTransition.duration`と`animation.duration`を`0`にしてください
-  - ページ遷移の方は`pageTransition.type`を`none`にしてもよいです
-  - Tips: `prefers-reduced-motion`メディア特性がついてたら自動でアニメーションが切れます
+    - `pageTransition.duration`と`animation.duration`を`0`にしてください
+    - ページ遷移の方は`pageTransition.type`を`none`にしてもよいです
+    - Tips: `prefers-reduced-motion`メディア特性がついてたら自動でアニメーションが切れます
 - 左下に常にスライドタイトルを表示しておきたい
-  - 今やってますね
-  - `footer`で表示する文字列を指定すればよいです
+    - 今やってますね
+    - `footer`で表示する文字列を指定すればよいです
 
 <!-- presen-it! slide-break -->
 <!-- presen-it! column-break -->
@@ -263,13 +263,13 @@ hue: 281.44
 
 1. **太字**、_斜体_、[リンク](https://youtu.be/dQw4w9WgXcQ)は当然使えます
 2. 今使ってますが箇条書きも使えます
-   - `ul`も`ol`も使えます
+    - `ul`も`ol`も使えます
 3. `インラインコード`も使えます
 
 ```md
 1. **太字**、_斜体_、[リンク](https://youtu.be/dQw4w9WgXcQ)は当然使えます
 2. 今使ってますが箇条書きも使えます
-   - `ul`も`ol`も使えます
+    - `ul`も`ol`も使えます
 3. `インラインコード`も使えます
 ```
 

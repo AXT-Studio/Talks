@@ -9,15 +9,15 @@ width: 1920
 height: 1080
 fontSize: 32
 fontFamily:
-  sans: [Ubuntu, "M PLUS 1", sans-serif]
-  mono: ["M PLUS 1 Code", monospace]
+    sans: [Ubuntu, "M PLUS 1", sans-serif]
+    mono: ["M PLUS 1 Code", monospace]
 break: soft
 footer: "理由のない「好き」は偽物か？ ― Ayasaka-Koto (AyaExpTech) @ZEN大プレゼン同好会 プレゼミ 第1回"
 pageTransition:
-  type: scroll
-  duration: 0.25
+    type: scroll
+    duration: 0.25
 animation:
-  duration: 0.125
+    duration: 0.125
 rawHTML: true
 hideInList: true # <- これは一覧ページで表示したくないときにつけるやつ
 ---
