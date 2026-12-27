@@ -8,6 +8,7 @@ export default defineConfig({
     presenit({
       includes: ["src/slides/**/index.md"],
       root: "src",
+      siteUrl: "https://axt-studio.github.io",
     }),
   ],
   staged: {
