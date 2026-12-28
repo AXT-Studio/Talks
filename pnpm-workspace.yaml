@@ -1,7 +1,7 @@
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
-  vite-plus: 1.11.1
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
+  vite-plus: 1.12.0
 minimumReleaseAgeExclude:
-  - "@jsr/ayaexptech__presen-it@2.1.4"
+  - "@jsr/ayaexptech__presen-it@2.1.4 || 3.0.0"
 overrides:
   vite@*: "catalog:"
