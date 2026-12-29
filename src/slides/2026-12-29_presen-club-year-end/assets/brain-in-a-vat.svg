@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-label="水槽の中の脳">
+  <defs>
+    <clipPath id="vat-inner">
+      <rect x="200" y="84" width="240" height="258" />
+    </clipPath>
+  </defs>
+
+  <!-- Ground line -->
+  <line x1="116" y1="392" x2="524" y2="392" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-opacity="0.3" />
+
+  <!-- External cables -->
+  <g fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.75">
+    <path d="M 213 49 C 166 49 144 76 144 126 C 144 162 122 180 94 180" />
+    <path d="M 427 49 C 474 49 496 76 496 126 C 496 162 518 180 546 180" />
+  </g>
+  <!-- Cable ends -->
+  <g fill="#ffffff" fill-opacity="0.2" stroke="#ffffff" stroke-width="4.5" stroke-opacity="0.75">
+    <circle cx="86" cy="180" r="7" />
+    <circle cx="554" cy="180" r="7" />
+  </g>
+
+  <!-- Liquid inside the vat -->
+  <g clip-path="url(#vat-inner)">
+    <path d="M 196 124 Q 238 112 280 124 T 364 124 T 448 124 L 448 346 L 196 346 Z" fill="#ffffff" fill-opacity="0.08" />
+    <path d="M 198 124 Q 238 112 280 124 T 364 124 T 442 124" fill="none" stroke="#ffffff" stroke-width="4" stroke-opacity="0.5" />
+  </g>
+
+  <!-- Internal electrode wires -->
+  <g fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-opacity="0.75">
+    <path d="M 276 82 C 276 114 270 136 280 160" />
+    <path d="M 320 82 C 320 112 324 134 320 156" />
+    <path d="M 364 82 C 364 114 370 136 360 160" />
+  </g>
+
+  <!-- Bubbles -->
+  <g fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-width="3.5" stroke-opacity="0.65">
+    <circle cx="228" cy="178" r="7" />
+    <circle cx="242" cy="150" r="4.5" />
+    <circle cx="224" cy="258" r="5" />
+    <circle cx="414" cy="168" r="8" />
+    <circle cx="400" cy="144" r="4" />
+    <circle cx="416" cy="276" r="5.5" />
+    <circle cx="262" cy="300" r="4" />
+  </g>
+
+  <!-- Stylized Brain -->
+  <g stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Brainstem -->
+    <path d="M 314 264 C 316 282 314 294 310 304 L 330 306 C 334 292 336 280 340 262" fill="#ffffff" fill-opacity="0.1" stroke-width="6" />
+
+    <!-- Cerebellum -->
+    <path d="M 340 258 C 342 282 378 284 384 264 C 386 256 382 248 374 246" fill="#ffffff" fill-opacity="0.12" stroke-width="6" />
+    <path d="M 351 264 C 360 267 370 266 376 261" fill="none" stroke-width="3.5" stroke-opacity="0.75" />
+    <path d="M 354 272 C 362 274 370 273 374 270" fill="none" stroke-width="3.5" stroke-opacity="0.75" />
+
+    <!-- Cerebrum outer shape -->
+    <path d="M 296 265
+             C 266 268 244 252 244 230
+             C 234 212 242 182 266 172
+             C 278 154 308 150 326 160
+             C 350 150 384 164 392 190
+             C 406 206 402 236 382 246
+             C 374 258 356 264 338 260
+             C 324 266 310 264 296 265 Z"
+          fill="#ffffff" fill-opacity="0.16" stroke-width="7" />
+
+    <!-- Simplified brain folds (sulci) -->
+    <g fill="none" stroke-width="5.5">
+      <path d="M 318 166 C 312 186 326 202 316 220" />
+      <path d="M 262 202 C 276 194 292 202 294 218 C 296 232 282 240 270 236" />
+      <path d="M 288 248 C 304 240 324 240 338 246" />
+      <path d="M 346 182 C 362 184 372 198 364 212 C 356 224 340 220 338 230" />
+      <path d="M 284 176 C 292 183 298 186 302 184" />
+      <path d="M 374 222 C 366 231 358 235 350 235" />
+    </g>
+
+    <!-- Electrode contact dots -->
+    <g fill="#ffffff" stroke="none">
+      <circle cx="280" cy="160" r="5" />
+      <circle cx="320" cy="156" r="5" />
+      <circle cx="360" cy="160" r="5" />
+    </g>
+  </g>
+
+  <!-- Glass Tank Outline (flush with lid and pedestal) -->
+  <line x1="198" y1="82" x2="198" y2="344" stroke="#ffffff" stroke-width="6" />
+  <line x1="442" y1="82" x2="442" y2="344" stroke="#ffffff" stroke-width="6" />
+
+  <!-- Glass Reflections -->
+  <g stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-opacity="0.32">
+    <line x1="214" y1="104" x2="214" y2="206" />
+    <line x1="214" y1="224" x2="214" y2="240" />
+  </g>
+
+  <!-- Top Lid / Cap -->
+  <path d="M 208 60 L 218 42 Q 222 36 230 36 L 410 36 Q 418 36 422 42 L 432 60 Z" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" />
+  <rect x="180" y="60" width="280" height="22" rx="8" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-width="6" />
+
+  <!-- Bottom Pedestal / Base -->
+  <rect x="176" y="344" width="288" height="22" rx="8" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-width="6" />
+  <rect x="156" y="366" width="328" height="24" rx="10" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-width="6" />
+  <!-- Small minimal panel dashes on base -->
+  <g stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-opacity="0.55">
+    <line x1="286" y1="378" x2="318" y2="378" />
+    <line x1="332" y1="378" x2="340" y2="378" />
+    <line x1="350" y1="378" x2="354" y2="378" />
+  </g>
+</svg>
