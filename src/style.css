@@ -15,10 +15,8 @@
     color-mix(in oklab, var(--ui-accent) 18%, transparent)
   );
 
-  --font-sans:
-    "Geist", "Inter", system-ui, -apple-system, "Segoe UI", "Hiragino Sans",
-    "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, sans-serif;
-  --font-mono: "Geist Mono", "JetBrains Mono", ui-monospace, "Noto Sans JP", monospace;
+  --font-sans: "Ubuntu", "M PLUS 1", sans-serif;
+  --font-mono: "M PLUS 1 Code", monospace;
 
   --radius: 4px;
   --max-width: 1120px;
